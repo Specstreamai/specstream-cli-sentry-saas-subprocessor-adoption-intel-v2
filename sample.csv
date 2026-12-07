@@ -1,0 +1,51 @@
+company_name,domain,vendor,service_category,processed_in,auth_label,hosting_platform,primary_cloud,dora_label,status,source
+Zoominfo,zoominfo.com,Sentry,Cloud and SaaS,Global,Enterprise Companies,,Amazon Web Services,Global Trust Disclosed,listed,https://www.zoominfo.com/legal/subprocessors
+Zapier,zapier.com,Sentry,Analytics and Observability,United States,Enterprise Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://zapier.com/legal/subprocessors
+beehiiv,beehiiv.com,Sentry,Analytics and Observability,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://subprocessors.beehiiv.com/sub-processor-list
+Crowdin,crowdin.com,Sentry,Analytics and Observability,United States,Enterprise Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://support.crowdin.com/sub-processors/
+Tryinteract,tryinteract.com,Sentry,Analytics and Observability,United States,Enterprise Companies,Netlify,Amazon Web Services,Global Trust Disclosed,listed,https://www.tryinteract.com/subprocessors/
+Getambassador,getambassador.com,Sentry,Analytics and Observability,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://trust.getambassador.com/subprocessors
+Supademo,supademo.com,Sentry,Analytics and Observability,Global,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://supademo.com/privacy-policy/subprocessors
+Sigma Computing,sigmacomputing.com,Sentry,Analytics and Observability,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.sigmacomputing.com/legal/subprocessors
+ch aviation,ch-aviation.com,Sentry,Analytics and Observability,Global,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://www.ch-aviation.com/subprocessors
+Ventrata,ventrata.com,Sentry,Analytics and Observability,Global,High Authority Companies,Google Cloud,Google Cloud,Global Trust Disclosed,listed,https://trust.ventrata.com/subprocessors
+Daily,daily.co,Sentry,Analytics and Observability,United States,High Authority Companies,Vercel,Amazon Web Services,Global Trust Disclosed,listed,https://www.daily.co/legal/sub-processors/
+Goosechase,goosechase.com,Sentry,Analytics and Observability,United States,High Authority Companies,OpenResty,Amazon Web Services,Global Trust Disclosed,listed,https://goosechase.com/sub-processors
+Rayyan,rayyan.ai,Sentry,Analytics and Observability,Global,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://trust.rayyan.ai/subprocessors
+Beebole,beebole.com,Sentry,Analytics and Observability,EU — Sentry's European region,High Authority Companies,Netlify,Google Cloud,Global Trust Disclosed,listed,https://beebole.com/es/sub-processor-list
+Fathom,fathom.video,Sentry,Analytics and Observability,United States,High Authority Companies,Cloudflare,Google Cloud,Global Trust Disclosed,listed,https://trust.fathom.video/subprocessors
+Yoodli,yoodli.ai,Sentry,Analytics and Observability,United States,High Authority Companies,Google Cloud,Amazon Web Services,Global Trust Disclosed,listed,https://trust.yoodli.ai/subprocessors
+Messente,messente.com,Sentry,Analytics and Observability,European Union,High Authority Companies,Nginx,HubSpot,EU DORA Regulated,listed,https://trust.messente.com/subprocessors
+Replicate,replicate.com,Sentry,Analytics and Observability,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://replicate.com/docs/topics/site-policy/subprocessors/
+Upfort,upfort.com,Sentry,Analytics and Observability,Global,High Authority Companies,Cloudflare,Google Cloud,Global Trust Disclosed,listed,https://www.upfort.com/subprocessors
+Zerofy,zerofy.net,Sentry,Analytics and Observability,United States,High Authority Companies,Cloudflare,Google Cloud,Global Trust Disclosed,listed,https://zerofy.net/legal/subprocessors.html
+Expo,expo.dev,Sentry,Analytics and Observability,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://expo.dev/privacy/subprocessors
+Blackmilkclothing,blackmilkclothing.com,Sentry,Analytics and Observability,United States,High Authority Companies,Nginx,Stripe,Global Trust Disclosed,listed,https://finderskeepers-us.blackmilkclothing.com/subprocessors
+RightMessage,rightmessage.com,Sentry,Analytics and Observability,United States,High Authority Companies,Netlify,Cloudflare,Global Trust Disclosed,listed,https://rightmessage.com/subprocessors
+Statusbrew,statusbrew.com,Sentry,Analytics and Observability,United States,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://statusbrew.com/sub-processors
+Vev,vev.design,Sentry,Analytics and Observability,Global,High Authority Companies,Cloudflare,Google Cloud,Global Trust Disclosed,listed,https://www.vev.design/subprocessors/
+dltHub,dlthub.com,Sentry,Analytics and Observability,United States,High Authority Companies,Netlify,Amazon Web Services,Global Trust Disclosed,listed,https://trust.dlthub.com/subprocessors
+Gorgias,gorgias.com,Sentry,Analytics and Observability,United States,Established Companies,Cloudflare,Google Cloud,Global Trust Disclosed,listed,https://www.gorgias.com/legal/list-of-data-subprocessors
+Abmatic AI,abmatic.ai,Sentry,Analytics and Observability,United States,Verified Companies,,Amazon Web Services,Global Trust Disclosed,listed,https://abmatic.ai/trust/subprocessors
+Accomplish,accomplish.ai,Sentry,Analytics and Observability,United States,Verified Companies,,Amazon Web Services,Global Trust Disclosed,listed,https://accomplish.ai/policies/sub-processor-list/
+ADEXMA,adexma.com,Sentry,Analytics and Observability,United States,Verified Companies,,Stripe,Global Trust Disclosed,listed,https://adexma.com/legal/subprocessors
+Aldwin,aldwin.io,Sentry,Analytics and Observability,Global,Verified Companies,,Cloudflare,Global Trust Disclosed,listed,https://aldwin.io/subprocessors/
+Alloy.ai,alloy.ai,Sentry,Analytics and Observability,United States,Verified Companies,,Salesforce,Global Trust Disclosed,listed,https://alloy.ai/subprocessors
+AnswerPeek,answerpeek.com,Sentry,Analytics and Observability,United States,Verified Companies,,Anthropic,Global Trust Disclosed,listed,https://www.answerpeek.com/subprocessors
+Aurum Life,aurum-life.com,Sentry,Analytics and Observability,United States,Verified Companies,,Cloudflare,Global Trust Disclosed,listed,https://aurum-life.com/sub-processors
+AxoDesk,axodesk.io,Sentry,Analytics and Observability,Global,Verified Companies,,Cloudflare,Global Trust Disclosed,listed,https://axodesk.io/subprocessors
+BirthdayPro,birthdaypro.io,Sentry,Analytics and Observability,Global,Verified Companies,,Stripe,Global Trust Disclosed,listed,https://birthdaypro.io/subprocessors
+Blockverse,blockverse.com,Sentry,Analytics and Observability,United States,Verified Companies,,Cloudflare,Global Trust Disclosed,listed,https://blockverse.com/subprocessors
+Blooma,blooma.io,Sentry,Analytics and Observability,Global,Verified Companies,,Cloudflare,Global Trust Disclosed,listed,https://blooma.io/legal/subencargados/
+BOSSMODE,bossmode.ing,Sentry,Analytics and Observability,Global,Verified Companies,,Cloudflare,Global Trust Disclosed,listed,https://www.bossmode.ing/subprocessors
+Cadu,cadu.app,Sentry,Analytics and Observability,Germany,Verified Companies,,Cloudflare,EU DORA Regulated,listed,https://cadu.app/sub-processors
+Chat2Guest,chat2guest.com,Sentry,Analytics and Observability,Vereinigte Staaten,Verified Companies,,Cloudflare,Global Trust Disclosed,listed,https://chat2guest.com/legal/subprocessors
+Chief Tools,chief.app,Sentry,Analytics and Observability,United States,Verified Companies,,Cloudflare,Global Trust Disclosed,listed,https://chief.app/subprocessors
+Ciralgo,ciralgo.com,Sentry,Analytics and Observability,EU region,Verified Companies,,Stripe,Global Trust Disclosed,listed,https://ciralgo.com/subprocessors/
+ClassFactor,classfactor.com,Sentry,Analytics and Observability,United States,Verified Companies,,Cloudflare,Global Trust Disclosed,listed,https://www.classfactor.com/subprocessors
+Co Teacher,co-teacher.com,Sentry,Analytics and Observability,United States,Verified Companies,,Amazon Web Services,Global Trust Disclosed,listed,https://co-teacher.com/legal/subprocessors
+Coldread,coldread.ai,Sentry,Analytics and Observability,United States,Verified Companies,,Cloudflare,Global Trust Disclosed,listed,https://coldread.ai/legal/sub-processors
+collects.io,collects.io,Sentry,Analytics and Observability,Global,Verified Companies,,Amazon Web Services,Global Trust Disclosed,listed,https://www.collects.io/sub-processors
+Complir,complir.io,Sentry,Analytics and Observability,Global,Verified Companies,,Microsoft Azure,Global Trust Disclosed,listed,https://www.complir.io/legal/sub-processors
+ConfigCat,configcat.com,Sentry,Analytics and Observability,Global,Verified Companies,,Amazon Web Services,Global Trust Disclosed,listed,https://configcat.com/policies/subprocessors/
+Couchdrop,couchdrop.io,Sentry,Analytics and Observability,United States,Verified Companies,,Amazon Web Services,Global Trust Disclosed,listed,https://trust.couchdrop.io/subprocessors
